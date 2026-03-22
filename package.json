@@ -1,0 +1,16 @@
+{
+  "name": "collage-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that creates square image collages",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.22.1",
+    "sharp": "^0.33.4",
+    "telegraf": "^4.16.3"
+  }
+}
